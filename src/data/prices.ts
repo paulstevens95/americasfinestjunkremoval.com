@@ -38,14 +38,11 @@ export const loads = [
 ];
 
 export const tables = {
-  single: {
-    title: "Common single items",
+  sofas: {
+    title: "Furniture prices",
     rows: [
-      ["Queen mattress", price.mattressQueen],
       ["Sofa with recliner", price.sofa],
-      ["Refrigerator or freezer", price.fridge],
-      ["Hot tub, empty and disconnected", price.hotTub],
-      ["Minimum for any pickup", price.minimum],
+      ["Other pieces", "Text a photo"],
     ],
   },
   furniture: {
@@ -53,9 +50,9 @@ export const tables = {
     rows: [
       ["Sofa with recliner", price.sofa],
       ["Queen mattress", price.mattressQueen],
-      ["Quarter trailer of furniture", price.quarter],
-      ["Half trailer of furniture", price.half],
-      ["Full trailer of furniture", price.full],
+      ["Quarter load of furniture", price.quarter],
+      ["Half load of furniture", price.half],
+      ["Full load of furniture", price.full],
     ],
   },
   mattress: {

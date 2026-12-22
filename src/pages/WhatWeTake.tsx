@@ -1,4 +1,3 @@
-import { Buttons } from "../components/Buttons";
 import { Cta } from "../components/Cta";
 import { Faqs } from "../components/Faqs";
 import { Intro } from "../components/Intro";
@@ -22,17 +21,15 @@ const faqs: Faq[] = [
 export default function WhatWeTake() {
   return (
     <>
-      <Intro title="What we take" lede="We haul almost anything from a home, yard, or business that isn't hazardous. If it's not listed here, text us a photo and we'll tell you.">
-        <Buttons />
-      </Intro>
+      <Intro title="What we take" lede={<>Almost anything from a home, yard, or business, as long as it isn't hazardous. <a href="#cant-take">See what we can't take</a></>} />
       <section className="wrap">
-        <h2>Main services</h2>
+        <h2>Services</h2>
         <ServiceList />
       </section>
       <section className="wrap halves top-aligned">
         <div className="prose">
           <h2>We also haul</h2>
-          <p>These are priced by how much of the trailer they fill, starting at {price.minimum}.</p>
+          <p>These are priced by how much of the trailer they fill. The minimum is {price.minimum}.</p>
           <h3 id="grills">Grills and outdoor kitchens</h3>
           <p>Gas, charcoal, electric, and pellet grills, smokers, fire pits, and built-in units. Tell us if there's a propane tank so we can plan for it.</p>
           <h3 id="playsets">Playsets and trampolines</h3>

@@ -6,11 +6,11 @@ import type { PageMeta } from "../../types";
 export const meta: PageMeta = {
   path: "/furniture.html",
   title: `Couch and Furniture Removal in San Diego | From ${price.minimum}`,
-  description: `Couch and furniture removal in San Diego and El Cajon. Reclining sofa ${price.sofa}, quarter trailer ${price.quarter}. We carry it out for you. Call or text ${business.phone}.`,
+  description: `Couch and furniture removal in San Diego and El Cajon. Reclining sofa ${price.sofa}, quarter load ${price.quarter}. We carry it out for you. Call or text ${business.phone}.`,
   service: {
     name: "Couch and furniture removal in San Diego",
     type: "Furniture and couches",
-    description: `We remove couches, beds, dressers, tables, and other furniture from anywhere in your home. A sofa with a recliner costs ${price.sofa}, and a quarter trailer of mixed furniture costs ${price.quarter}.`,
+    description: `We remove couches, beds, dressers, tables, and other furniture from anywhere in your home. A sofa with a recliner costs ${price.sofa}, and a quarter load of mixed furniture costs ${price.quarter}.`,
   },
 };
 

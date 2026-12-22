@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
 import { services } from "../data/nav";
-import { militaryDiscount, price, type PriceTableData } from "../data/prices";
+import { business } from "../data/business";
+import { price, type PriceTableData } from "../data/prices";
 import type { Faq, PageMeta } from "../types";
-import { Buttons } from "./Buttons";
 import { Cta } from "./Cta";
 import { Faqs } from "./Faqs";
 import { Intro } from "./Intro";
@@ -22,17 +22,17 @@ interface Props {
 
 const defaultNote = `Prices are per item, with a ${price.minimum} minimum per pickup.`;
 
-export function ServiceLayout({ meta, tables, priceNote = defaultNote, bookUrl, photo, faqs, related, children }: Props) {
+export function ServiceLayout({ meta, tables, priceNote = defaultNote, bookUrl = "/bookonline.html", photo, faqs, related, children }: Props) {
   const service = meta.service!;
   return (
     <>
-      <Intro title={service.name} lede={service.description} crumb={service.type}>
-        <Buttons bookUrl={bookUrl} />
-      </Intro>
+      <Intro title={service.name} lede={service.description} crumb={service.type} />
       <div className="wrap split">
         <aside aria-label="Prices">
-          {tables ? tables.map((t) => <PriceTable key={t.title} table={t} />) : <><h2>Price by trailer load</h2><Loads /></>}
-          <p className="note">{priceNote} Active duty and veteran military get {militaryDiscount} off. <a href="/pricing.html">See all pricing</a></p>
+          {tables ? tables.map((t) => <PriceTable key={t.title} table={t} />) : <><h2>Price by load</h2><Loads /></>}
+          <p className="note">{priceNote} <a href="/pricing.html">See all pricing</a></p>
+          <a className="btn primary wide" href={bookUrl}>Book a pickup</a>
+          <p className="note center">Or call or text <a href={`tel:${business.phoneLink}`}>{business.phone}</a></p>
         </aside>
         <div className="prose">
           {photo && <img className="photo" src={`/images/photos/${photo.file}`} alt={photo.alt} width={800} height={600} loading="lazy" />}

@@ -8,9 +8,9 @@ const desktopNav: NavItem[] = [
   { title: "About", path: "/about.html" },
 ];
 
-function MenuList({ label, items, path }: { label: string; items: NavItem[]; path: string }) {
+function MenuList({ label, items, path, className }: { label: string; items: NavItem[]; path: string; className: string }) {
   return (
-    <div>
+    <div className={className}>
       <p className="label">{label}</p>
       <ul>
         {items.map((item) => (
@@ -32,19 +32,19 @@ export function Header({ path }: { path: string }) {
             <img src="/images/logo.webp" alt={business.name} width={480} height={109} />
           </a>
           <nav className="desk" aria-label="Main">
+            <button type="button" popoverTarget="menu" className={services.some((s) => s.path === path) ? "current" : undefined}>Services <Icon name="down" size={16} /></button>
             {desktopNav.map((item) => (
               <a key={item.path} href={item.path} aria-current={item.path === path ? "page" : undefined}>{item.title}</a>
             ))}
-            <button type="button" popoverTarget="menu">All pages</button>
             <a href={`tel:${business.phoneLink}`} className="tel">{business.phone}</a>
-            <a href="/bookonline.html" className="btn primary">Book online</a>
+            <a href="/bookonline.html" className="btn">Book a pickup</a>
           </nav>
         </div>
       </header>
       <nav id="menu" popover="auto" aria-label="All pages">
         <div className="cols">
-          <MenuList label="Start here" items={mainNav} path={path} />
-          <MenuList label="Services" items={services} path={path} />
+          <MenuList label="Main pages" className="menu-main" items={mainNav} path={path} />
+          <MenuList label="Services" className="menu-services" items={services} path={path} />
         </div>
       </nav>
       <nav className="bar" aria-label="Quick actions">

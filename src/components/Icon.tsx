@@ -4,6 +4,7 @@ const paths = {
   book: "M4 6h16v14H4zM8 3v5M16 3v5M4 11h16",
   menu: "M4 6h16M4 12h16M4 18h16",
   arrow: "M9 5l7 7-7 7",
+  down: "M6 9l6 6 6-6",
 };
 
 export function Icon({ name, size = 22 }: { name: keyof typeof paths; size?: number }) {

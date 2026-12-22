@@ -6,11 +6,11 @@ import type { PageMeta } from "../../types";
 export const meta: PageMeta = {
   path: "/junk.html",
   title: `Junk Hauling and Cleanouts in San Diego | From ${price.minimum}`,
-  description: `Garage, estate, rental, and storage cleanouts in San Diego and El Cajon. Quarter trailer ${price.quarter}, half ${price.half}, full ${price.full}. Call or text ${business.phone}.`,
+  description: `Garage, estate, rental, and storage cleanouts in San Diego and El Cajon. Quarter load ${price.quarter}, half ${price.half}, full ${price.full}. Call or text ${business.phone}.`,
   service: {
     name: "Junk hauling and cleanouts in San Diego",
     type: "Junk and cleanouts",
-    description: `We clear garages, rentals, estates, storage units, and offices, and haul extra household trash. Loads cost ${price.quarter} for a quarter trailer, ${price.half} for a half, and ${price.full} for a full 16 cubic yards.`,
+    description: `We clear garages, rentals, estates, storage units, and offices, and haul extra household trash. Loads cost ${price.quarter} for a quarter load, ${price.half} for a half, and ${price.full} for a full 16 cubic yards.`,
   },
 };
 

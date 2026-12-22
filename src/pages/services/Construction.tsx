@@ -6,11 +6,11 @@ import type { PageMeta } from "../../types";
 export const meta: PageMeta = {
   path: "/construction.html",
   title: `Construction Debris Removal in San Diego | From ${price.quarter}`,
-  description: `Construction debris and carpet removal in San Diego and El Cajon. Quarter trailer ${price.quarter}, half ${price.half}, full ${price.full}. For homeowners and contractors.`,
+  description: `Construction debris and carpet removal in San Diego and El Cajon. Quarter load ${price.quarter}, half ${price.half}, full ${price.full}. For homeowners and contractors.`,
   service: {
     name: "Construction debris and carpet removal in San Diego",
     type: "Construction debris",
-    description: `We haul drywall, lumber, tile, carpet, cabinets, and other remodeling debris. Loads cost ${price.quarter} for a quarter trailer, ${price.half} for a half, and ${price.full} for a full 16 cubic yards.`,
+    description: `We haul drywall, lumber, tile, carpet, cabinets, and other remodeling debris. Loads cost ${price.quarter} for a quarter load, ${price.half} for a half, and ${price.full} for a full 16 cubic yards.`,
   },
 };
 

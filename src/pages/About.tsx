@@ -1,53 +1,44 @@
-import { Buttons } from "../components/Buttons";
 import { Cta } from "../components/Cta";
-import { Faqs } from "../components/Faqs";
 import { Intro } from "../components/Intro";
 import { business } from "../data/business";
 import { militaryDiscount } from "../data/prices";
-import type { Faq, PageMeta } from "../types";
+import type { PageMeta } from "../types";
 
 export const meta: PageMeta = {
   path: "/about.html",
   title: "About Us and Service Area | El Cajon Junk Removal",
-  description: "America's Finest Junk Removal is a small family business in El Cajon. We pick up within 25 miles, including San Diego, La Mesa, Santee, and Chula Vista.",
+  description: "America's Finest Junk Removal is a family business in El Cajon, serving San Diego, La Mesa, Santee, Chula Vista, and nearby. See our service area and hours.",
 };
 
-const faqs: Faq[] = [
-  { q: "Do you serve all of San Diego County?", a: `We pick up within ${business.radiusMiles} miles of El Cajon. That covers most of the city of San Diego, East County, and the South Bay. If you're farther out, call or text and ask.` },
-  { q: "Do you give free quotes?", a: `Yes. Call or text ${business.phone}.` },
-];
-
 export default function About() {
+  const [yelp, google] = business.reviews;
   return (
     <>
       <Intro
-        title="A family junk removal business in El Cajon"
-        lede={`America's Finest Junk Removal is a small family business based in El Cajon. We haul junk from homes and businesses within ${business.radiusMiles} miles, and no job is too large or too small.`}
-      >
-        <Buttons />
-      </Intro>
-      <div className="wrap">
-        <img className="photo" src="/images/photos/truck-and-trailer.webp" alt="Our gray pickup truck and dump trailer parked on the street" width={1000} height={341} />
-      </div>
+        title="A family business in El Cajon"
+        lede="America's Finest Junk Removal is small and local. We pick up from homes and businesses across San Diego, East County, and the South Bay."
+      />
       <section className="wrap halves top-aligned">
         <div className="prose">
-          <h2>Where we pick up</h2>
-          <p>Our service area is a {business.radiusMiles} mile radius around {business.city}. That includes:</p>
+          <h2>Service area</h2>
+          <p>We usually work within {business.radiusMiles} miles of {business.city}, including:</p>
           <ul className="columns">{business.cities.map((c) => <li key={c}>{c}</li>)}</ul>
-          <p>Not on the list? Text us your ZIP code and we'll let you know.</p>
+          <p>A little farther out? <a href={`sms:${business.phoneLink}`}>Text us your ZIP code</a> and we'll let you know.</p>
         </div>
-        <div className="prose">
-          <h2>What to expect</h2>
-          <ul>
-            <li>We do the lifting and loading.</li>
-            <li>Our prices are <a href="/pricing.html">posted online</a>.</li>
-            <li>Active duty and veteran military get {militaryDiscount} off.</li>
-            <li>We're open {business.hours.text}, and closed on Sunday.</li>
-            <li>You can pay by {business.payment}.</li>
-          </ul>
-          <Faqs faqs={faqs} />
+        <div>
+          <h2>Good to know</h2>
+          <dl className="facts">
+            <div><dt>Hours</dt><dd>{business.hours.text}</dd></div>
+            <div><dt>Phone</dt><dd><a href={`tel:${business.phoneLink}`}>{business.phone}</a>, call or text</dd></div>
+            <div><dt>Payment</dt><dd>Cash, check, Venmo, PayPal, or credit card</dd></div>
+            <div><dt>Military</dt><dd>{militaryDiscount} off for active duty and veterans</dd></div>
+            <div><dt>Reviews</dt><dd><a href={yelp.url}>{yelp.site}</a> and <a href={google.url}>{google.site}</a></dd></div>
+          </dl>
         </div>
       </section>
+      <div className="wrap spaced">
+        <img className="photo" src="/images/photos/hero-800.webp" srcSet="/images/photos/hero-800.webp 800w, /images/photos/hero-1600.webp 1600w" sizes="(min-width: 1160px) 1120px, 100vw" alt="Our dump trailer loaded with boxes and old cabinets outside a San Diego home" width={1600} height={843} loading="lazy" />
+      </div>
       <Cta />
     </>
   );

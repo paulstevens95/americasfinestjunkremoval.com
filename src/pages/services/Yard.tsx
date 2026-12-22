@@ -6,11 +6,11 @@ import type { PageMeta } from "../../types";
 export const meta: PageMeta = {
   path: "/yard.html",
   title: `Yard Waste Removal in San Diego | From ${price.quarter} a Load`,
-  description: `Yard waste removal in San Diego and El Cajon. Branches, leaves, stumps, sod, and dirt. Quarter trailer ${price.quarter}, half ${price.half}, full ${price.full}. ${price.minimum} minimum.`,
+  description: `Yard waste removal in San Diego and El Cajon. Branches, leaves, stumps, sod, and dirt. Quarter load ${price.quarter}, half ${price.half}, full ${price.full}. ${price.minimum} minimum.`,
   service: {
     name: "Yard waste removal in San Diego",
     type: "Yard waste",
-    description: `We haul branches, leaves, clippings, stumps, and other yard debris. Loads cost ${price.quarter} for a quarter trailer, ${price.half} for a half, and ${price.full} for a full 16 cubic yards.`,
+    description: `We haul branches, leaves, clippings, stumps, and other yard debris. Loads cost ${price.quarter} for a quarter load, ${price.half} for a half, and ${price.full} for a full 16 cubic yards.`,
   },
 };
 

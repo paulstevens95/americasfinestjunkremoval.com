@@ -13,7 +13,7 @@ export const mainNav: NavItem[] = [
   { title: "Home", path: "/" },
   { title: "Pricing", path: "/pricing.html" },
   { title: "What we take", path: "/whatwetake.html" },
-  { title: "Book online", path: "/bookonline.html" },
+  { title: "Book a pickup", path: "/bookonline.html" },
   { title: "About and service area", path: "/about.html" },
 ];
 

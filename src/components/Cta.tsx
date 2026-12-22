@@ -1,15 +1,14 @@
 import { business } from "../data/business";
-import { Buttons } from "./Buttons";
 
 export function Cta() {
   return (
     <section className="wrap">
       <div className="cta">
         <div>
-          <h2>Get a free quote</h2>
-          <p>Text a photo of what you need gone to {business.phone}, or pick a time online. We take {business.payment}.</p>
+          <h2>Want a price first?</h2>
+          <p>Text a photo to <a href={`sms:${business.phoneLink}`}>{business.phone}</a> and we'll reply with one. You can also call, {business.hours.text}.</p>
         </div>
-        <Buttons />
+        <a className="btn primary" href="/bookonline.html">Book a pickup</a>
       </div>
     </section>
   );
