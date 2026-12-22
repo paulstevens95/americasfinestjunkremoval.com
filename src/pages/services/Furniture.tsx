@@ -6,11 +6,11 @@ import type { PageMeta } from "../../types";
 export const meta: PageMeta = {
   path: "/furniture.html",
   title: `Couch and Furniture Removal in San Diego | From ${price.minimum}`,
-  description: `Couch and furniture removal in San Diego and El Cajon. Sofas ${price.sofa} to ${price.sofaLarge}, dressers ${price.furniture}, quarter load ${price.quarter}. We carry it out for you. Call or text ${business.phone}.`,
+  description: `Couch and furniture removal in San Diego and El Cajon. Sofas ${price.sofa} to ${price.sofaLarge}, sectionals ${price.sectional}, dressers ${price.furniture}, quarter load ${price.quarter}. We carry it out for you. Call or text ${business.phone}.`,
   service: {
     name: "Couch and furniture removal in San Diego",
     type: "Furniture and couches",
-    description: `We remove couches, beds, dressers, tables, and other furniture from anywhere in your home. A sofa costs ${price.sofa} to ${price.sofaLarge} depending on size, and a quarter load of mixed furniture costs ${price.quarter}.`,
+    description: `We remove couches, beds, dressers, tables, and other furniture from anywhere in your home. A sofa costs ${price.sofa} to ${price.sofaLarge} depending on size, a sectional costs ${price.sectional}, and a quarter load of mixed furniture costs ${price.quarter}.`,
   },
 };
 
@@ -23,7 +23,7 @@ export default function Furniture() {
       photo={{ file: "furniture-trailer.webp", alt: "Our dump trailer filled above the rails with furniture and mattresses" }}
       related={["/mattress.html", "/appliances.html", "/junk.html"]}
       faqs={[
-        { q: "How much does it cost to remove a couch?", a: `A sofa up to 84 inches is ${price.sofa}. A larger sofa, a sectional, or one with recliners is ${price.sofaLarge}.` },
+        { q: "How much does it cost to remove a couch?", a: `A sofa up to 84 inches is ${price.sofa}. A larger sofa or one with recliners is ${price.sofaLarge}, and a sectional is ${price.sectional}.` },
         { q: "Will you take furniture that's broken or stained?", a: "Yes. Condition doesn't matter." },
         { q: "Do you take office furniture?", a: "Yes, including desks, chairs, shelving, and full office cleanouts." },
       ]}

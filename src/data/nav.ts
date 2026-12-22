@@ -18,7 +18,7 @@ export const mainNav: NavItem[] = [
 ];
 
 export const services: ServiceItem[] = [
-  { title: "Furniture and couches", path: "/furniture.html", price: `Sofas ${price.sofa}–${price.sofaLarge}` },
+  { title: "Furniture and couches", path: "/furniture.html", price: `Sofas ${price.sofa}–${price.sectional}` },
   { title: "Mattresses", path: "/mattress.html", price: `${price.mattressTwin}–${price.mattressKing}` },
   { title: "Appliances and fridges", path: "/appliances.html", price: `Fridges ${price.fridge}` },
   { title: "TVs and e-waste", path: "/ewaste.html", price: `TVs from ${price.tvSmall}` },

@@ -7,6 +7,7 @@ export const price = {
   full: "$600",
   sofa: "$60",
   sofaLarge: "$90",
+  sectional: "$120",
   furniture: "$60",
   furnitureLarge: "$90",
   mattressTwin: "$50",
@@ -46,7 +47,8 @@ export const loads = [
 
 const furnitureRows: PriceTableData["rows"] = [
   ["Sofa up to 84 inches", price.sofa],
-  ["Large sofa, sectional, or recliner sofa", price.sofaLarge],
+  ["Larger sofa or recliner sofa", price.sofaLarge],
+  ["Sectional couch", price.sectional],
   ["Desk, dresser, or similar", price.furniture],
   ["Armoire, corner desk, or TV cabinet", price.furnitureLarge],
 ];
