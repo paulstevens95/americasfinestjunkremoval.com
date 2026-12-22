@@ -1,9 +1,0 @@
-{%- assign b = site.data.business -%}
-<footer>
-  <div class="wrap">
-    <p><strong>{{ b.name }}</strong><br>{{ b.city }}, {{ b.state }}<br><a href="tel:{{ b.phone_link }}">{{ b.phone }}</a></p>
-    <ul>{% for p in site.data.nav.main %}<li><a href="{{ p.url }}">{{ p.title }}</a></li>{% endfor %}</ul>
-    <ul>{% for p in site.data.nav.services %}<li><a href="{{ p.url }}">{{ p.title }}</a></li>{% endfor %}</ul>
-    <p class="copy">© {{ site.time | date: "%Y" }} {{ b.name }}</p>
-  </div>
-</footer>

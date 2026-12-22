@@ -1,0 +1,45 @@
+import { ServiceLayout } from "../../components/ServiceLayout";
+import { business } from "../../data/business";
+import { price, tables } from "../../data/prices";
+import type { PageMeta } from "../../types";
+
+export const meta: PageMeta = {
+  path: "/furniture.html",
+  title: `Couch and Furniture Removal in San Diego | From ${price.minimum}`,
+  description: `Couch and furniture removal in San Diego and El Cajon. Reclining sofa ${price.sofa}, quarter trailer ${price.quarter}. We carry it out for you. Call or text ${business.phone}.`,
+  service: {
+    name: "Couch and furniture removal in San Diego",
+    type: "Furniture and couches",
+    description: `We remove couches, beds, dressers, tables, and other furniture from anywhere in your home. A sofa with a recliner costs ${price.sofa}, and a quarter trailer of mixed furniture costs ${price.quarter}.`,
+  },
+};
+
+export default function Furniture() {
+  return (
+    <ServiceLayout
+      meta={meta}
+      tables={[tables.furniture]}
+      priceNote={`There's a ${price.minimum} minimum per pickup. For pieces that aren't listed, text a photo for a price.`}
+      photo={{ file: "furniture-trailer.webp", alt: "Our dump trailer filled above the rails with furniture and mattresses" }}
+      related={["/mattress.html", "/appliances.html", "/junk.html"]}
+      faqs={[
+        { q: "How much does it cost to remove a couch?", a: `A sofa with a recliner is ${price.sofa}. For a loveseat, sectional, or sleeper sofa, text a photo to ${business.phone} for a price.` },
+        { q: "Will you take furniture that's broken or stained?", a: "Yes. Condition doesn't matter." },
+        { q: "Do you take office furniture?", a: "Yes, including desks, chairs, shelving, and full office cleanouts." },
+      ]}
+    >
+      <h2>Furniture we take</h2>
+      <ul>
+        <li>Sofas, sectionals, loveseats, recliners, and futons</li>
+        <li>Bed frames, headboards, dressers, and nightstands</li>
+        <li>Dining tables, chairs, hutches, and china cabinets</li>
+        <li>Desks, bookcases, and office chairs</li>
+        <li>TV stands and entertainment centers</li>
+        <li>Cribs and changing tables</li>
+        <li>Patio furniture</li>
+      </ul>
+      <h2>Getting it out of the house</h2>
+      <p>Leave it where it is. When you ask for a quote, tell us about stairs, tight doorways, or anything that has to come apart, so we arrive ready for it.</p>
+    </ServiceLayout>
+  );
+}

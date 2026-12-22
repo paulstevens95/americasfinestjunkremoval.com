@@ -1,6 +1,0 @@
-{%- assign b = site.data.business -%}
-<div class="btns">
-  <a class="btn red" href="{{ include.book | default: '/bookonline.html' }}">Book online</a>
-  <a class="btn" href="tel:{{ b.phone_link }}">Call {{ b.phone }}</a>
-  <a class="btn" href="sms:{{ b.phone_link }}">Text a photo</a>
-</div>

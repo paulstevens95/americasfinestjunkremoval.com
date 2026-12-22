@@ -1,6 +1,0 @@
-{%- assign t = site.data.prices[include.key] -%}
-<table class="prices" id="{{ include.key }}">
-  <caption>{{ t.title }}</caption>
-  <thead class="sr"><tr><th scope="col">Item</th><th scope="col">Price</th></tr></thead>
-  <tbody>{% for r in t.rows %}<tr><th scope="row">{{ r.item }}</th><td>{{ r.price }}</td></tr>{% endfor %}</tbody>
-</table>

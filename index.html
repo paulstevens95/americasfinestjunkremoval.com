@@ -1,48 +1,15 @@
----
-title: Home
-seo_title: Junk Removal in San Diego and El Cajon | America's Finest
-description: Family-owned junk removal in San Diego and El Cajon. Pickups from $50, full trailer $600. We do the lifting. Call or text (619) 631-8336 for a free quote.
-faqs:
-  - q: How much does junk removal cost in San Diego?
-    a: We charge $50 minimum, $150 for a quarter trailer, $300 for a half trailer, and $600 for a full 16 cubic yard trailer. Many single items have a flat price. [See all prices](/pricing.html).
-  - q: Do I need to move anything outside?
-    a: No. We carry items out of your house, garage, or yard and load them ourselves. You only need to point.
-  - q: What can't you take?
-    a: We can't take batteries, fluorescent bulbs, or most hazardous waste. [See what we take](/whatwetake.html).
-  - q: How do I get a quote?
-    a: Call or text (619) 631-8336. A photo of the pile is the quickest way to describe it. Quotes are free.
----
-<section class="hero">
-  <div>
-    <img src="/images/photos/hero-800.webp" srcset="/images/photos/hero-800.webp 800w, /images/photos/hero-1600.webp 1600w" sizes="(min-width:1000px) 540px, 100vw" alt="Our dump trailer loaded with boxes and old cabinets outside a San Diego home" width="1600" height="843" fetchpriority="high">
-    <div class="wrap">
-      <h1>Junk removal in San Diego and El Cajon</h1>
-      <p class="lede">We're a small family business that hauls away furniture, appliances, and everything else you want gone. You point, we do the lifting. Pickups start at $50.</p>
-      {% include buttons.html %}
-    </div>
-  </div>
-</section>
-<div class="wrap body">
-  {% include price-table.html key="loads" %}
-  <p>Small job? The minimum is $50. Active duty and veteran military get 20% off. <a href="/pricing.html">See prices for single items</a></p>
-  {% include before-after.html name="half" alt="boxes and packing waste piled beside a garage" caption="This half-trailer job cost $300." %}
-</div>
-<div class="wrap">
-  <h2>What do you need gone?</h2>
-  <ul class="grid">
-    {% for s in site.data.nav.services %}<li><a href="{{ s.url }}">{{ s.title }}<span>{{ s.price }}</span></a></li>{% endfor %}
-  </ul>
-  <p style="margin-top:1rem">Grills, playsets, gym equipment, and scrap metal too. <a href="/whatwetake.html">See everything we take</a></p>
-</div>
-<div class="wrap body">
-  <h2>How it works</h2>
-  <ol class="steps">
-    <li><strong>Tell us what you have.</strong> Call, text a photo, or book a time online.</li>
-    <li><strong>Get a price.</strong> It's based on the item, or on how much of the trailer you fill.</li>
-    <li><strong>We load it and haul it away.</strong> Nothing needs to be moved outside first.</li>
-  </ol>
-  <h2>Where we work</h2>
-  <p>We're based in El Cajon and pick up within 25 miles, including San Diego, La Mesa, Santee, Lakeside, Spring Valley, and Chula Vista. <a href="/about.html">See our service area</a></p>
-  <h2>Common questions</h2>
-  {% include faqs.html faqs=page.faqs %}
-</div>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!--head-->
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="/images/favicon.png" type="image/png" sizes="96x96" />
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+  </head>
+  <body>
+    <div id="root"><!--app--></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
