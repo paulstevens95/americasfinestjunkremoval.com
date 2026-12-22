@@ -4,6 +4,9 @@ import "@fontsource-variable/archivo/wght.css";
 import "./styles/site.css";
 import { App } from "./App";
 import { findPage } from "./routes";
+import { trackContacts } from "./tracking";
+
+trackContacts();
 
 const root = document.getElementById("root")!;
 const page = findPage(window.location.pathname);

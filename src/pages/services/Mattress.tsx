@@ -19,7 +19,7 @@ export default function Mattress() {
     <ServiceLayout
       meta={meta}
       tables={[tables.mattress]}
-      bookUrl={`${business.bookingUrl}/mattress`}
+      bookUrl="/bookonline.html#mattress"
       photo={{ file: "mattress-pickup.webp", alt: "Two mattresses and a small desk loaded in our pickup truck" }}
       related={["/furniture.html", "/junk.html", "/appliances.html"]}
       faqs={[

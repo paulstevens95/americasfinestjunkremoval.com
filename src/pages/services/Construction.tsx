@@ -18,7 +18,7 @@ export default function Construction() {
   return (
     <ServiceLayout
       meta={meta}
-      bookUrl={`${business.bookingUrl}/general-junk-pickup`}
+      bookUrl="/bookonline.html#general-junk-pickup"
       priceNote={`There's a ${price.minimum} minimum per pickup.`}
       photo={{ file: "construction-debris.webp", alt: "A pile of old fence boards, scrap wood, and a grill in a backyard" }}
       related={["/yard.html", "/junk.html", "/appliances.html"]}

@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { Intro } from "../components/Intro";
 import { business } from "../data/business";
 import type { PageMeta } from "../types";
@@ -8,9 +9,15 @@ export const meta: PageMeta = {
   description: `Pick a time for junk removal in San Diego or El Cajon. Choose a mattress, one or two items, or a trailer load. You can also call or text ${business.phone}.`,
 };
 
-const calendar = `${business.bookingUrl}?embed_domain=americasfinestjunkremoval.com&embed_type=Inline&hide_landing_page_details=1&hide_gdpr_banner=1&primary_color=c8281e`;
+const events = ["mattress", "flat-rate", "general-junk-pickup"];
+const options = "?embed_domain=americasfinestjunkremoval.com&embed_type=Inline&hide_landing_page_details=1&hide_gdpr_banner=1&primary_color=c8281e";
 
 export default function BookOnline() {
+  const [event, setEvent] = useState("");
+  useEffect(() => {
+    const requested = window.location.hash.slice(1);
+    if (events.includes(requested)) setEvent(`/${requested}`);
+  }, []);
   return (
     <>
       <Intro
@@ -18,7 +25,7 @@ export default function BookOnline() {
         lede={<>Choose what you have, then pick a time at least 24 hours from now. If you'd rather talk to us, call <a href={`tel:${business.phoneLink}`}>{business.phone}</a> or <a href={`sms:${business.phoneLink}`}>send a text</a>.</>}
       />
       <div className="wrap booking">
-        <iframe src={calendar} title="Booking calendar" />
+        <iframe key={event} src={business.bookingUrl + event + options} title="Booking calendar" />
         <p className="note">Calendar not loading? <a href={business.bookingUrl}>Open it on Calendly</a></p>
         <h2>After you book</h2>
         <ul>
