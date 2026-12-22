@@ -3,6 +3,7 @@ export const business = {
   url: "https://americasfinestjunkremoval.com",
   phone: "(619) 631-8336",
   phoneLink: "+16196318336",
+  owner: "Paul",
   city: "El Cajon",
   state: "CA",
   latitude: 32.7948,

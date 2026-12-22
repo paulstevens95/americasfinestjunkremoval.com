@@ -7,7 +7,7 @@ import type { PageMeta } from "../types";
 export const meta: PageMeta = {
   path: "/about.html",
   title: "About Us and Service Area | El Cajon Junk Removal",
-  description: "America's Finest Junk Removal is a family business in El Cajon, serving San Diego, La Mesa, Santee, Chula Vista, and nearby. See our service area and hours.",
+  description: "America's Finest Junk Removal is a family business in El Cajon. The owner comes to every pickup in San Diego, La Mesa, Santee, Chula Vista, and nearby.",
 };
 
 export default function About() {
@@ -20,6 +20,8 @@ export default function About() {
       />
       <section className="wrap halves top-aligned">
         <div className="prose">
+          <h2>Who you'll meet</h2>
+          <p>{business.owner} owns the business and comes to every pickup in person, sometimes with help.</p>
           <h2>Service area</h2>
           <p>We usually work within {business.radiusMiles} miles of {business.city}, including:</p>
           <ul className="columns">{business.cities.map((c) => <li key={c}>{c}</li>)}</ul>

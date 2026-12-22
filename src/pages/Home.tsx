@@ -61,7 +61,7 @@ export default function Home() {
           <h2>How it works</h2>
           <ol className="steps">
             <li><strong>Book a time online,</strong> or text us a photo if you want a price first.</li>
-            <li><strong>We come to you</strong> and carry everything out. You don't need to move it.</li>
+            <li><strong>We come to you</strong> and carry everything out. {business.owner}, the owner, is at every pickup.</li>
             <li><strong>We load it and haul it away.</strong></li>
           </ol>
         </div>

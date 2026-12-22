@@ -15,7 +15,7 @@ export default function BookOnline() {
     <>
       <Intro
         title="Book a pickup"
-        lede={<>Choose what you have, then pick a time. If you'd rather talk to us, call <a href={`tel:${business.phoneLink}`}>{business.phone}</a> or <a href={`sms:${business.phoneLink}`}>send a text</a>.</>}
+        lede={<>Choose what you have, then pick a time at least 24 hours from now. If you'd rather talk to us, call <a href={`tel:${business.phoneLink}`}>{business.phone}</a> or <a href={`sms:${business.phoneLink}`}>send a text</a>.</>}
       />
       <div className="wrap booking">
         <iframe src={calendar} title="Booking calendar" />
