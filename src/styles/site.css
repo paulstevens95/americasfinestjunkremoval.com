@@ -119,6 +119,9 @@ section.hero { margin-top: clamp(1.8rem, 5vw, 4rem); }
 .photo { width: 100%; border-radius: var(--radius); margin-bottom: 2rem; }
 .spaced { margin-top: clamp(3rem, 8vw, 5.5rem); }
 .spaced .photo { margin: 0; aspect-ratio: 2.2; object-fit: cover; object-position: center 30%; }
+.owner { display: grid; grid-template-columns: 132px 1fr; gap: 20px; align-items: center; }
+.owner img { width: 100%; border: 1px solid var(--line); border-radius: var(--radius); }
+.owner p { margin: 0; }
 .ba { margin: 0; }
 .ba > div { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; border-radius: var(--radius); overflow: hidden; }
 .ba span { position: relative; }

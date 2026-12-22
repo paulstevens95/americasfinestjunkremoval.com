@@ -21,7 +21,10 @@ export default function About() {
       <section className="wrap halves top-aligned">
         <div className="prose">
           <h2>Who you'll meet</h2>
-          <p>{business.owner} owns the business and comes to every pickup in person, sometimes with help.</p>
+          <div className="owner">
+            <img src="/images/photos/paul.webp" alt={`${business.owner}, owner of ${business.name}`} width={400} height={400} />
+            <p>{business.owner} owns the business and comes to every pickup in person, sometimes with help.</p>
+          </div>
           <h2>Service area</h2>
           <p>We usually work within {business.radiusMiles} miles of {business.city}, including:</p>
           <ul className="columns">{business.cities.map((c) => <li key={c}>{c}</li>)}</ul>
