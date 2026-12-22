@@ -11,7 +11,7 @@ export function Footer() {
       <div className="wrap">
         <div>
           <p><strong>{business.name}</strong></p>
-          <p>Family-owned in {business.city}, {business.state}<br /><a href={`tel:${business.phoneLink}`}>{business.phone}</a></p>
+          <p>Family-owned in {business.city}, {business.state}<br /><a href={`tel:${business.phoneLink}`}>{business.phone}</a><br />{business.hours.text}<br /><a href={business.google.profileUrl}>Reviews on Google</a></p>
         </div>
         <Links items={mainNav} />
         <Links items={services} />

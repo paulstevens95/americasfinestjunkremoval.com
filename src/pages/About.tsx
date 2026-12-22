@@ -42,6 +42,7 @@ export default function About() {
             <li>We do the lifting and loading.</li>
             <li>Our prices are <a href="/pricing.html">posted online</a>.</li>
             <li>Active duty and veteran military get {militaryDiscount} off.</li>
+            <li>We're open {business.hours.text}, and closed on Sunday.</li>
             <li>You can pay by {business.payment}.</li>
           </ul>
           <Faqs faqs={faqs} />

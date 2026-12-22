@@ -15,7 +15,7 @@ export const meta: PageMeta = {
 
 const faqs: Faq[] = [
   { q: "Can you take apart large items?", a: "Yes. We dismantle playsets, trampolines, and gym equipment before loading them." },
-  { q: "Do you take paint cans?", a: "Only if they're empty and dried out. We can't take liquid paint." },
+  { q: "Do you take paint cans?", a: "Only if they're empty and dried out. We can't take liquid paint or any other liquid hazardous waste." },
   { q: "Do you work with businesses?", a: "Yes. We clear offices, rentals, and storage units as well as homes." },
 ];
 
@@ -48,7 +48,7 @@ export default function WhatWeTake() {
             <ul>
               <li>Batteries, including lithium and lead-acid</li>
               <li>Fluorescent light bulbs</li>
-              <li>Liquid paint</li>
+              <li>Liquid hazardous waste of any kind, including paint</li>
               <li>Most other hazardous waste</li>
             </ul>
             <p>Not sure about something? Text a photo to <a href={`sms:${business.phoneLink}`}>{business.phone}</a>.</p>

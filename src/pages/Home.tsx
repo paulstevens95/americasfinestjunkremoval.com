@@ -20,7 +20,8 @@ const faqs: Faq[] = [
     a: <>We charge {price.minimum} minimum, {price.quarter} for a quarter trailer, {price.half} for a half trailer, and {price.full} for a full 16 cubic yard trailer. Many single items have a flat price. <a href="/pricing.html">See all prices</a></>,
   },
   { q: "Do I need to move anything outside?", a: "No. We carry items out of your house, garage, or yard and load them ourselves. You only need to point." },
-  { q: "What can't you take?", a: <>We can't take batteries, fluorescent bulbs, or most hazardous waste. <a href="/whatwetake.html">See what we take</a></> },
+  { q: "What can't you take?", a: <>We can't take batteries, fluorescent bulbs, liquid hazardous waste, or most other hazardous waste. <a href="/whatwetake.html">See what we take</a></> },
+  { q: "When are you open?", a: `${business.hours.text}. We're closed on Sunday.` },
   { q: "How do I get a quote?", a: `Call or text ${business.phone}. A photo of the pile is the quickest way to describe it. Quotes are free.` },
 ];
 
@@ -32,6 +33,7 @@ export default function Home() {
           <h1>Junk removal in San Diego and El Cajon</h1>
           <p className="lede">We're a small family business that hauls away furniture, appliances, and everything else you want gone. You point, we do the lifting. Pickups start at {price.minimum}.</p>
           <Buttons />
+          <p className="rating"><a href={business.google.profileUrl}>Rated {business.google.rating} out of 5 on Google, from {business.google.reviews} reviews</a></p>
         </div>
         <img
           src="/images/photos/hero-800.webp"

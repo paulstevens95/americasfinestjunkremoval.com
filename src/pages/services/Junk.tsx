@@ -41,7 +41,7 @@ export default function Junk() {
         <li>Bagged trash and cardboard</li>
         <li>Furniture and appliances</li>
       </ul>
-      <p>We can't take batteries, fluorescent bulbs, or most hazardous waste. <a href="/whatwetake.html#cant-take">See the full list</a></p>
+      <p>We can't take batteries, fluorescent bulbs, liquid hazardous waste, or most other hazardous waste. <a href="/whatwetake.html#cant-take">See the full list</a></p>
     </ServiceLayout>
   );
 }

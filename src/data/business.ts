@@ -9,6 +9,13 @@ export const business = {
   longitude: -116.9625,
   radiusMiles: 25,
   payment: "cash, check, Venmo, PayPal, or credit card",
+  hours: { text: "Monday to Saturday, 6 AM to 9 PM", days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], opens: "06:00", closes: "21:00" },
+  google: {
+    profileUrl: "https://share.google/kyciBeUk7rZWmqv9t",
+    mapUrl: "https://www.google.com/maps?cid=468111505706906709",
+    rating: "5.0",
+    reviews: 12,
+  },
   bookingUrl: "https://calendly.com/americasfinestjunkremoval",
   cities: [
     "El Cajon", "La Mesa", "Santee", "Lakeside", "Spring Valley", "Lemon Grove", "San Diego",
@@ -16,5 +23,5 @@ export const business = {
   ],
 };
 
-// Paste a Google Analytics 4 ID (G-XXXXXXXXXX) here to turn analytics on.
-export const analyticsId: string = "";
+// The Analytics property the old UA-177311300-1 tag was already sending to.
+export const analyticsId = "G-831J1ZN2DT";

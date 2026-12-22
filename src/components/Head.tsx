@@ -18,6 +18,9 @@ function schemaFor({ path, service }: PageMeta) {
       priceRange: `${price.minimum}-${price.full}`,
       paymentAccepted: business.payment,
       address: { "@type": "PostalAddress", addressLocality: business.city, addressRegion: business.state, addressCountry: "US" },
+      openingHoursSpecification: { "@type": "OpeningHoursSpecification", dayOfWeek: business.hours.days, opens: business.hours.opens, closes: business.hours.closes },
+      hasMap: business.google.mapUrl,
+      sameAs: [business.google.profileUrl],
       areaServed: {
         "@type": "GeoCircle",
         geoMidpoint: { "@type": "GeoCoordinates", latitude: business.latitude, longitude: business.longitude },
@@ -41,6 +44,12 @@ function schemaFor({ path, service }: PageMeta) {
   return JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replaceAll("<", "\\u003c");
 }
 
+// The visit_home_page conversion in Analytics only matches /index.html, which old in-site Home links used.
+const analyticsScript = `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+window["ga-disable-${analyticsId}"]=location.hostname==="localhost";
+gtag("js",new Date());gtag("config","${analyticsId}");
+if(location.pathname==="/"&&document.referrer.startsWith(location.origin+"/"))gtag("event","visit_home_page");`;
+
 export function Head({ meta }: { meta: PageMeta }) {
   const url = business.url + meta.path;
   return (
@@ -58,16 +67,8 @@ export function Head({ meta }: { meta: PageMeta }) {
       <meta property="og:image:height" content="630" />
       <meta name="twitter:card" content="summary_large_image" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: schemaFor(meta) }} />
-      {analyticsId && (
-        <>
-          <script async src={`https://www.googletagmanager.com/gtag/js?id=${analyticsId}`} />
-          <script
-            dangerouslySetInnerHTML={{
-              __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","${analyticsId}");`,
-            }}
-          />
-        </>
-      )}
+      <script async src={`https://www.googletagmanager.com/gtag/js?id=${analyticsId}`} />
+      <script dangerouslySetInnerHTML={{ __html: analyticsScript }} />
     </>
   );
 }
