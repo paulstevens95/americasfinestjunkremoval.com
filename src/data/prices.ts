@@ -3,11 +3,18 @@ export const price = {
   minimum: "$50",
   quarter: "$150",
   half: "$300",
+  threeQuarter: "$450",
   full: "$600",
-  sofa: "$90",
+  sofa: "$60",
+  sofaLarge: "$90",
+  furniture: "$60",
+  furnitureLarge: "$90",
   mattressTwin: "$50",
   mattressQueen: "$60",
   mattressKing: "$80",
+  boxSpring: "$20",
+  bedFrameMetal: "$10",
+  bedFrameWood: "$20",
   fridge: "$60–$100",
   washer: "$40–$60",
   tvSmall: "$50",
@@ -37,18 +44,25 @@ export const loads = [
   { name: "Full load", yards: 16, fill: 1, price: price.full },
 ];
 
+const furnitureRows: PriceTableData["rows"] = [
+  ["Sofa up to 84 inches", price.sofa],
+  ["Large sofa, sectional, or recliner sofa", price.sofaLarge],
+  ["Desk, dresser, or similar", price.furniture],
+  ["Armoire, corner desk, or TV cabinet", price.furnitureLarge],
+];
+
 export const tables = {
   sofas: {
     title: "Furniture prices",
     rows: [
-      ["Sofa with recliner", price.sofa],
+      ...furnitureRows,
       ["Other pieces", "Text a photo"],
     ],
   },
   furniture: {
     title: "Furniture prices",
     rows: [
-      ["Sofa with recliner", price.sofa],
+      ...furnitureRows,
       ["Queen mattress", price.mattressQueen],
       ["Quarter load of furniture", price.quarter],
       ["Half load of furniture", price.half],
@@ -63,6 +77,9 @@ export const tables = {
       ["Queen", price.mattressQueen],
       ["King", price.mattressKing],
       ["California king", price.mattressKing],
+      ["Add a box spring", `+${price.boxSpring}`],
+      ["Add a metal bed frame", `+${price.bedFrameMetal}`],
+      ["Add a wood bed frame", `+${price.bedFrameWood}`],
     ],
   },
   appliances: {

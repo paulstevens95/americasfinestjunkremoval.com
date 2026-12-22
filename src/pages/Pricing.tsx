@@ -25,7 +25,7 @@ const itemTables = [
 
 const faqs: Faq[] = [
   { q: "Why are some items listed under the minimum?", a: `The minimum is ${price.minimum} per pickup. Items under ${price.minimum} are add-on prices for when we're already picking up something else.` },
-  { q: "What if my load is between two sizes?", a: `Text a photo to ${business.phone} and we'll give you a price for it.` },
+  { q: "What if my load is between two sizes?", a: `Three quarters of the trailer is about ${price.threeQuarter}. For anything else, text a photo to ${business.phone} and we'll give you a price.` },
   { q: "How big is the trailer?", a: "It holds 16 cubic yards. A half load is 8 and a quarter load is 4." },
   { q: "Is there a military discount?", a: `Yes. Active duty and veteran military get ${militaryDiscount} off.` },
   { q: "How can I pay?", a: `By ${business.payment}.` },

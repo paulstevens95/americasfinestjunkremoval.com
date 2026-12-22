@@ -24,8 +24,8 @@ export default function Mattress() {
       related={["/furniture.html", "/junk.html", "/appliances.html"]}
       faqs={[
         { q: "How much does it cost to have a queen mattress removed?", a: `A queen mattress is ${price.mattressQueen}.` },
-        { q: "Do you take box springs?", a: "Yes, in every size. Tell us when you book so we can include them in your price." },
-        { q: "Can you take the bed frame too?", a: "Yes. We take frames, headboards, platform beds, and adjustable bases." },
+        { q: "Do you take box springs?", a: `Yes, in every size. A box spring is ${price.boxSpring} when it goes with a mattress.` },
+        { q: "Can you take the bed frame too?", a: `Yes. With a mattress, a metal frame is ${price.bedFrameMetal} and a wood frame is ${price.bedFrameWood}. We also take headboards, platform beds, and adjustable bases.` },
       ]}
     >
       <h2>Bedding we take</h2>
