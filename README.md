@@ -20,7 +20,7 @@ Pushing to `master` deploys through GitHub Actions. In the repo settings, Pages 
 | Change | File |
 |---|---|
 | Prices, everywhere they appear | `src/data/prices.ts` |
-| Phone, hours, service area, Google rating, payment, Analytics ID | `src/data/business.ts` |
+| Phone, hours, service area, review ratings and links, payment, Analytics ID | `src/data/business.ts` |
 | Menu and footer links | `src/data/nav.ts` |
 | Words on a page | `src/pages/` and `src/pages/services/` |
 | Colors and layout | `src/styles/site.css` |

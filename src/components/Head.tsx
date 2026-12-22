@@ -19,8 +19,8 @@ function schemaFor({ path, service }: PageMeta) {
       paymentAccepted: business.payment,
       address: { "@type": "PostalAddress", addressLocality: business.city, addressRegion: business.state, addressCountry: "US" },
       openingHoursSpecification: { "@type": "OpeningHoursSpecification", dayOfWeek: business.hours.days, opens: business.hours.opens, closes: business.hours.closes },
-      hasMap: business.google.mapUrl,
-      sameAs: [business.google.profileUrl],
+      hasMap: business.mapUrl,
+      sameAs: business.reviews.map((r) => r.url),
       areaServed: {
         "@type": "GeoCircle",
         geoMidpoint: { "@type": "GeoCoordinates", latitude: business.latitude, longitude: business.longitude },

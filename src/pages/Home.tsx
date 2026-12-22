@@ -3,6 +3,7 @@ import { Buttons } from "../components/Buttons";
 import { Cta } from "../components/Cta";
 import { Faqs } from "../components/Faqs";
 import { Loads } from "../components/Loads";
+import { Reviews } from "../components/Reviews";
 import { ServiceList } from "../components/ServiceList";
 import { business } from "../data/business";
 import { militaryDiscount, price } from "../data/prices";
@@ -13,6 +14,8 @@ export const meta: PageMeta = {
   title: "Junk Removal in San Diego and El Cajon | America's Finest",
   description: `Family-owned junk removal in San Diego and El Cajon. Pickups from ${price.minimum}, full trailer ${price.full}. We do the lifting. Call or text ${business.phone} for a free quote.`,
 };
+
+const topReviews = business.reviews[0];
 
 const faqs: Faq[] = [
   {
@@ -33,7 +36,7 @@ export default function Home() {
           <h1>Junk removal in San Diego and El Cajon</h1>
           <p className="lede">We're a small family business that hauls away furniture, appliances, and everything else you want gone. You point, we do the lifting. Pickups start at {price.minimum}.</p>
           <Buttons />
-          <p className="rating"><a href={business.google.profileUrl}>Rated {business.google.rating} out of 5 on Google, from {business.google.reviews} reviews</a></p>
+          <p className="rating"><a href="#reviews">{topReviews.rating} stars from {topReviews.count} {topReviews.site} reviews</a></p>
         </div>
         <img
           src="/images/photos/hero-800.webp"
@@ -69,6 +72,8 @@ export default function Home() {
           </ol>
         </div>
       </section>
+
+      <Reviews />
 
       <section className="wrap halves top-aligned">
         <div>
