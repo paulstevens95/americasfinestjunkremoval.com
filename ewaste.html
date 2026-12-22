@@ -1,199 +1,29 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>E-Waste - America's Finest Junk Removal</title>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link
-      href="https://assets.calendly.com/assets/external/widget.css"
-      rel="stylesheet"
-    />
-    <link
-      rel="icon"
-      href="images/PNG/favicon.png"
-      type="image/png"
-      sizes="16x16"
-    />
-    <script
-      src="https://assets.calendly.com/assets/external/widget.js"
-      type="text/javascript"
-    ></script>
-    <!-- Font Awesome for icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script
-      async
-      src="https://www.googletagmanager.com/gtag/js?id=UA-177311300-1"
-    ></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        dataLayer.push(arguments);
-      }
-      gtag("js", new Date());
-      gtag("config", "UA-177311300-1");
-    </script>
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            colors: {
-              primary: '#f32853',
-              secondary: '#323037',
-            }
-          }
-        }
-      }
-    </script>
-  </head>
-  <body class="bg-white font-sans">
-    <!-- Header will be loaded here -->
-    <div id="header-container"></div>
-
-    <!-- Banner -->
-    <section
-      class="pt-24 md:pt-32 bg-cover bg-center relative"
-      style="background-image: url('images/trailer.jpg')"
-    >
-      <div class="absolute inset-0 bg-black bg-opacity-50"></div>
-      <div class="relative text-center py-20 md:py-32">
-        <div class="container mx-auto px-4">
-          <h2 class="text-3xl md:text-5xl font-bold text-white mb-6">
-            E-Waste
-          </h2>
-          <p class="text-xl md:text-2xl text-white mb-8">
-            We safely recycle any E-Waste we haul for you. We work with Urban Corps of San Diego for all our recycling
-          </p>
-          <div class="flex justify-center">
-            <a
-              href="#"
-              class="px-6 py-3 bg-primary text-white font-bold text-lg rounded hover:bg-opacity-90 transition duration-300"
-              onclick="Calendly.initPopupWidget({url: 'https://calendly.com/americasfinestjunkremoval?hide_landing_page_details=1&hide_event_type_details=1&primary_color=ff0004'});return false;"
-            >Book Online</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Main Content -->
-    <main class="py-12 md:py-16">
-      <div class="container mx-auto px-4">
-        <section class="max-w-4xl mx-auto">
-          <h4 class="text-xl md:text-2xl font-bold mb-6 text-center">
-            E-Waste can come in many forms. Here is a helpful table to know if
-            your E-Waste will be cheap to have hauled away. We are unable to haul any hazardous E-Waste
-          </h4>
-          
-          <div class="overflow-x-auto mb-10">
-            <table class="w-full bg-white shadow-md rounded-lg overflow-hidden">
-              <thead class="bg-gray-100 text-gray-800">
-                <tr>
-                  <th class="px-6 py-3 text-left font-bold">Item</th>
-                  <th class="px-6 py-3 text-left font-bold">Is it Hazardous?</th>
-                  <th class="px-6 py-3 text-left font-bold">Charge</th>
-                </tr>
-              </thead>
-              <tbody class="divide-y divide-gray-200">
-                <tr class="hover:bg-gray-50">
-                  <td class="px-6 py-4">Computer Monitor (LCD)</td>
-                  <td class="px-6 py-4">No</td>
-                  <td class="px-6 py-4">$20</td>
-                </tr>
-                <tr class="hover:bg-gray-50">
-                  <td class="px-6 py-4">Computer Tower/Desktop</td>
-                  <td class="px-6 py-4">No</td>
-                  <td class="px-6 py-4">$20</td>
-                </tr>
-                <tr class="hover:bg-gray-50">
-                  <td class="px-6 py-4">Laptop</td>
-                  <td class="px-6 py-4">No</td>
-                  <td class="px-6 py-4">$15</td>
-                </tr>
-                <tr class="hover:bg-gray-50">
-                  <td class="px-6 py-4">TV (LCD, LED, Plasma)</td>
-                  <td class="px-6 py-4">No</td>
-                  <td class="px-6 py-4">$50-$75 depending on size</td>
-                </tr>
-                <tr class="hover:bg-gray-50">
-                  <td class="px-6 py-4">TV (Old Tube TV)</td>
-                  <td class="px-6 py-4">No</td>
-                  <td class="px-6 py-4">$75-$150 depending on size</td>
-                </tr>
-                <tr class="hover:bg-gray-50">
-                  <td class="px-6 py-4">Printer/Scanner</td>
-                  <td class="px-6 py-4">No</td>
-                  <td class="px-6 py-4">$25-$50 depending on size</td>
-                </tr>
-                <tr class="hover:bg-gray-50">
-                  <td class="px-6 py-4">Microwave</td>
-                  <td class="px-6 py-4">No</td>
-                  <td class="px-6 py-4">$30</td>
-                </tr>
-                <tr class="hover:bg-gray-50">
-                  <td class="px-6 py-4">Gaming Console</td>
-                  <td class="px-6 py-4">No</td>
-                  <td class="px-6 py-4">$15</td>
-                </tr>
-                <tr class="hover:bg-gray-50">
-                  <td class="px-6 py-4">Batteries (Lithium, Lead-Acid)</td>
-                  <td class="px-6 py-4">Yes</td>
-                  <td class="px-6 py-4">Cannot be hauled</td>
-                </tr>
-                <tr class="hover:bg-gray-50">
-                  <td class="px-6 py-4">Fluorescent Light Bulbs</td>
-                  <td class="px-6 py-4">Yes</td>
-                  <td class="px-6 py-4">Cannot be hauled</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          
-          <div class="bg-white rounded-lg shadow-md p-4">
-            <div 
-              class="calendly-inline-widget"
-              data-url="https://calendly.com/americasfinestjunkremoval?hide_landing_page_details=1&hide_gdpr_banner=1"
-              style="min-width: 320px; height: 630px"
-            ></div>
-          </div>
-        </section>
-      </div>
-    </main>
-
-    <!-- Footer -->
-    <footer class="bg-gray-100 py-8">
-      <div class="container mx-auto px-4 text-center">
-        <p class="text-gray-600">© 2025 America's Finest Junk Removal - San Diego, CA</p>
-      </div>
-    </footer>
-
-    <script>
-  // Function to load header
-  function loadHeader() {
-    fetch('header.html')
-      .then(response => response.text())
-      .then(data => {
-        document.getElementById('header-container').innerHTML = data;
-        
-        // After header is loaded, we need to reattach event listeners
-        document.getElementById('mobile-menu-button').addEventListener('click', function() {
-          const mobileMenu = document.getElementById('mobile-menu');
-          mobileMenu.classList.toggle('hidden');
-        });
-        
-        // Check for admin hash
-        if (window.location.hash === '#admin') {
-          document.getElementById('admin-link').classList.remove('hidden');
-          document.getElementById('mobile-admin-link').classList.remove('hidden');
-        }
-      })
-      .catch(error => {
-        console.error('Error loading header:', error);
-      });
-  }
-  
-  // Load header when page loads
-  document.addEventListener('DOMContentLoaded', loadHeader);
-</script>
-  </body>
-</html>
+---
+layout: service
+title: TVs and e-waste
+seo_title: TV and E-Waste Removal in San Diego | From $50
+description: TV and electronics removal in San Diego and El Cajon. TVs $50 to $125, computers $20. See prices and what we can't take, or text (619) 631-8336.
+h1: TV and e-waste removal in San Diego
+answer: We remove TVs for $50 to $125, depending on size and type. Computers, monitors, and printers can be added to a pickup for $15 to $50 each.
+prices: [tv, electronics]
+related: [/appliances.html, /furniture.html, /junk.html]
+redirect_from:
+  - /televisions.html
+  - /electronics.html
+faqs:
+  - q: Do you take old tube TVs?
+    a: Yes. Tube and projection TVs are $125.
+  - q: Can you take a TV off the wall?
+    a: Yes. Removing the wall mount adds $25.
+  - q: Can I have just a laptop or monitor picked up?
+    a: Yes, but the $50 minimum applies. Electronics under $50 are priced as add-ons to a larger pickup.
+---
+<div class="no">
+  <h2>Electronics we can't take</h2>
+  <ul class="items">
+    <li>Loose batteries, including lithium and lead-acid</li>
+    <li>Fluorescent light bulbs</li>
+  </ul>
+</div>
+<h2>Before we pick up a computer</h2>
+<p>Back up your files and erase the drive, or remove it. We don't wipe data.</p>

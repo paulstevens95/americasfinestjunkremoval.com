@@ -1,0 +1,32 @@
+{%- assign b = site.data.business -%}
+<header class="top">
+  <div class="wrap">
+    <a href="/" class="logo"><img src="/images/logo.webp" alt="{{ b.name }}" width="480" height="109"></a>
+    <nav class="desk" aria-label="Main">
+      <a href="/pricing.html">Pricing</a>
+      <a href="/whatwetake.html">What we take</a>
+      <a href="/about.html">About</a>
+      <button type="button" popovertarget="menu">All pages</button>
+      <a href="tel:{{ b.phone_link }}" class="tel">{{ b.phone }}</a>
+      <a href="/bookonline.html" class="btn red">Book online</a>
+    </nav>
+  </div>
+</header>
+<nav id="menu" popover aria-label="All pages">
+  <div class="cols">
+    <div>
+      <p class="label">Start here</p>
+      <ul>{% for p in site.data.nav.main %}<li><a href="{{ p.url }}"{% if page.url == p.url %} aria-current="page"{% endif %}>{{ p.title }}</a></li>{% endfor %}</ul>
+    </div>
+    <div>
+      <p class="label">Services</p>
+      <ul>{% for p in site.data.nav.services %}<li><a href="{{ p.url }}"{% if page.url == p.url %} aria-current="page"{% endif %}>{{ p.title }}</a></li>{% endfor %}</ul>
+    </div>
+  </div>
+</nav>
+<nav class="bar" aria-label="Quick actions">
+  <a href="tel:{{ b.phone_link }}">{% include icon.html name="phone" %}Call</a>
+  <a href="sms:{{ b.phone_link }}">{% include icon.html name="text" %}Text</a>
+  <a href="/bookonline.html" class="red">{% include icon.html name="book" %}Book</a>
+  <button type="button" popovertarget="menu">{% include icon.html name="menu" %}Menu</button>
+</nav>

@@ -1,0 +1,25 @@
+---
+layout: default
+---
+<div class="intro">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/whatwetake.html">What we take</a> / <span aria-current="page">{{ page.title }}</span></nav>
+    <h1>{{ page.h1 }}</h1>
+    <p class="lede">{{ page.answer }}</p>
+    {% include buttons.html book=page.book_url %}
+  </div>
+</div>
+<div class="wrap body">
+  {% for key in page.prices %}{% include price-table.html key=key %}{% endfor %}
+  <p class="note">{{ page.price_note | default: "Prices are per item, with a $50 minimum per pickup. Active duty and veteran military get 20% off." }} <a href="/pricing.html">See all pricing</a></p>
+  {% if page.photo %}
+  <img class="photo" src="/images/photos/{{ page.photo }}" alt="{{ page.photo_alt }}" width="800" height="600" loading="lazy">
+  {% endif %}
+  {{ content }}
+  <h2>Common questions</h2>
+  {% include faqs.html faqs=page.faqs %}
+  <h2>Related services</h2>
+  <ul class="links">
+    {% for url in page.related %}{% assign s = site.data.nav.services | where: "url", url | first %}<li><a href="{{ s.url }}">{{ s.title }}</a></li>{% endfor %}
+  </ul>
+</div>

@@ -1,0 +1,33 @@
+---
+title: About and service area
+seo_title: About Us and Service Area | El Cajon Junk Removal
+description: America's Finest Junk Removal is a small family business in El Cajon. We pick up within 25 miles, including San Diego, La Mesa, Santee, and Chula Vista.
+faqs:
+  - q: Do you serve all of San Diego County?
+    a: We pick up within 25 miles of El Cajon. That covers most of the city of San Diego, East County, and the South Bay. If you're farther out, call or text and ask.
+  - q: Do you give free quotes?
+    a: Yes. Call or text (619) 631-8336.
+---
+<div class="intro">
+  <div class="wrap">
+    <h1>A family junk removal business in El Cajon</h1>
+    <p class="lede">America's Finest Junk Removal is a small family business based in El Cajon. We haul junk from homes and businesses within 25 miles, and no job is too large or too small.</p>
+    {% include buttons.html %}
+  </div>
+</div>
+<div class="wrap body">
+  <img class="photo" src="/images/photos/truck-and-trailer.webp" alt="Our gray pickup truck and dump trailer parked on the street" width="1000" height="341">
+  <h2 style="margin-top:1.4rem">Where we pick up</h2>
+  <p>Our service area is a 25 mile radius around El Cajon. That includes:</p>
+  <ul class="items many">{% for c in site.data.business.cities %}<li>{{ c }}</li>{% endfor %}</ul>
+  <p>Not on the list? Text us your ZIP code and we'll let you know.</p>
+  <h2>What to expect</h2>
+  <ul class="items">
+    <li>We do the lifting and loading.</li>
+    <li>Our prices are <a href="/pricing.html">posted online</a>.</li>
+    <li>Active duty and veteran military get 20% off.</li>
+    <li>You can pay by {{ site.data.business.payment }}.</li>
+  </ul>
+  <h2>Common questions</h2>
+  {% include faqs.html faqs=page.faqs %}
+</div>

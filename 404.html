@@ -1,0 +1,15 @@
+---
+title: Page not found
+description: This page doesn't exist.
+permalink: /404.html
+sitemap: false
+noindex: true
+---
+<div class="wrap body">
+  <h1>We couldn't find that page</h1>
+  <p>It may have moved. Here's everything on the site:</p>
+  <ul class="links">
+    {% for p in site.data.nav.main %}<li><a href="{{ p.url }}">{{ p.title }}</a></li>{% endfor %}
+    {% for p in site.data.nav.services %}<li><a href="{{ p.url }}">{{ p.title }}</a></li>{% endfor %}
+  </ul>
+</div>
