@@ -18,6 +18,7 @@ export default function Yard() {
   return (
     <ServiceLayout
       meta={meta}
+      bookUrl={`${business.bookingUrl}/general-junk-pickup`}
       priceNote={`There's a ${price.minimum} minimum per pickup.`}
       photo={{ file: "yard-dirt-trailer.webp", alt: "A wheelbarrow of dirt next to our trailer with its loading ramp down" }}
       related={["/construction.html", "/junk.html", "/hot-tub.html"]}

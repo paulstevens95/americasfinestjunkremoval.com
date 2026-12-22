@@ -18,6 +18,7 @@ export default function Junk() {
   return (
     <ServiceLayout
       meta={meta}
+      bookUrl={`${business.bookingUrl}/general-junk-pickup`}
       priceNote={`There's a ${price.minimum} minimum per pickup.`}
       photo={{ file: "junk-pile.webp", alt: "A large pile of boxes, buckets, wood, and bags waiting for pickup in a backyard" }}
       related={["/furniture.html", "/appliances.html", "/construction.html"]}

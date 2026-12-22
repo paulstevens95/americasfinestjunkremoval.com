@@ -5,7 +5,7 @@ import type { PageMeta } from "../types";
 export const meta: PageMeta = {
   path: "/bookonline.html",
   title: "Book Junk Removal in San Diego | America's Finest",
-  description: `Pick a time for junk removal in San Diego or El Cajon. Choose mattress, single item, or multiple items, or call or text ${business.phone} instead.`,
+  description: `Pick a time for junk removal in San Diego or El Cajon. Choose a mattress, one or two items, or a trailer load. You can also call or text ${business.phone}.`,
 };
 
 const calendar = `${business.bookingUrl}?embed_domain=americasfinestjunkremoval.com&embed_type=Inline&hide_landing_page_details=1&hide_gdpr_banner=1&primary_color=c8281e`;
@@ -19,8 +19,14 @@ export default function BookOnline() {
       />
       <div className="wrap booking">
         <iframe src={calendar} title="Booking calendar" />
-        <p className="note">For multiple items, we arrive within a 2-hour window and contact you when we're on our way.</p>
         <p className="note">Calendar not loading? <a href={business.bookingUrl}>Open it on Calendly</a></p>
+        <h2>After you book</h2>
+        <ul>
+          <li>Text a photo of what's going to <a href={`sms:${business.phoneLink}`}>{business.phone}</a> so we can confirm your price before we come.</li>
+          <li>The time you pick is an arrival window: 1 hour for a mattress or one or two items, 2 hours for a trailer load. We'll contact you when we're on our way.</li>
+          <li>You approve the final price before we load anything.</li>
+          <li>To change your time, use the link in your confirmation email.</li>
+        </ul>
       </div>
     </>
   );
