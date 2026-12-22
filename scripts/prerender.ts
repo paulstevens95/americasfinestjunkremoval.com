@@ -7,7 +7,7 @@ const { rendered, redirects, siteUrl } = (await import(
 )) as typeof import("../src/entry-server.tsx");
 
 const template = readFileSync("dist/index.html", "utf8");
-const fileFor = (path: string) => `dist${path === "/" ? "/index.html" : path}`;
+const fileFor = (path: string) => `dist${path === "/" ? "/index" : path}.html`;
 
 for (const { path, head, body } of rendered) {
   const html = template.replace("<!--head-->", () => head).replace("<!--app-->", () => body);
@@ -23,6 +23,7 @@ for (const [from, to] of Object.entries(redirects)) {
 <head>
 <meta charset="utf-8">
 <title>Page moved</title>
+<script>sessionStorage.setItem("referrer",document.referrer);location.replace("${to}"+location.search+location.hash)</script>
 <link rel="canonical" href="${url}">
 <meta http-equiv="refresh" content="0; url=${to}">
 <meta name="viewport" content="width=device-width, initial-scale=1">

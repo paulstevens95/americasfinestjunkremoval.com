@@ -4,7 +4,7 @@ import { price } from "../../data/prices";
 import type { PageMeta } from "../../types";
 
 export const meta: PageMeta = {
-  path: "/yard.html",
+  path: "/yard-waste-removal",
   title: `Yard Waste Removal in San Diego | From ${price.quarter} a Load`,
   description: `Yard waste removal in San Diego and El Cajon. Branches, leaves, stumps, sod, and dirt. Quarter load ${price.quarter}, half ${price.half}, full ${price.full}. ${price.minimum} minimum.`,
   service: {
@@ -18,14 +18,14 @@ export default function Yard() {
   return (
     <ServiceLayout
       meta={meta}
-      bookUrl="/bookonline.html#general-junk-pickup"
+      bookUrl="/book-online#general-junk-pickup"
       priceNote={`There's a ${price.minimum} minimum per pickup.`}
       photo={{ file: "yard-dirt-trailer.webp", alt: "A wheelbarrow of dirt next to our trailer with its loading ramp down" }}
-      related={["/construction.html", "/junk.html", "/hot-tub.html"]}
+      related={["/construction-debris-removal", "/junk-removal", "/hot-tub-removal"]}
       faqs={[
         { q: "Do I need to bag the leaves and branches?", a: "No. We can load loose piles." },
         { q: "Do you take dirt and sod?", a: `Yes, in limited amounts because of the weight. Text a photo to ${business.phone} so we can check.` },
-        { q: "Do you take old playsets and trampolines?", a: <>Yes, and we take them apart. <a href="/whatwetake.html#playsets">See what else we haul</a></> },
+        { q: "Do you take old playsets and trampolines?", a: <>Yes, and we take them apart. <a href="/what-we-take#playsets">See what else we haul</a></> },
       ]}
     >
       <h2>Yard waste we take</h2>

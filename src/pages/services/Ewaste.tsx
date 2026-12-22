@@ -4,7 +4,7 @@ import { price, tables } from "../../data/prices";
 import type { PageMeta } from "../../types";
 
 export const meta: PageMeta = {
-  path: "/ewaste.html",
+  path: "/electronics-removal",
   title: `TV and E-Waste Removal in San Diego | From ${price.tvSmall}`,
   description: `TV and electronics removal in San Diego and El Cajon. TVs ${price.tvSmall} to ${price.tvTube}, computers ${price.computer}. See prices and what we can't take, or text ${business.phone}.`,
   service: {
@@ -19,7 +19,7 @@ export default function Ewaste() {
     <ServiceLayout
       meta={meta}
       tables={[tables.tv, tables.electronics]}
-      related={["/appliances.html", "/furniture.html", "/junk.html"]}
+      related={["/appliance-removal", "/furniture-removal", "/junk-removal"]}
       faqs={[
         { q: "Do you take old tube TVs?", a: `Yes. Tube and projection TVs are ${price.tvTube}.` },
         { q: "Can you take a TV off the wall?", a: `Yes. Removing the wall mount adds ${price.tvMount}.` },

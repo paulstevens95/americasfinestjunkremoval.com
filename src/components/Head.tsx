@@ -35,7 +35,7 @@ function schemaFor({ path, service }: PageMeta) {
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: `${business.url}/` },
-          { "@type": "ListItem", position: 2, name: "What we take", item: `${business.url}/whatwetake.html` },
+          { "@type": "ListItem", position: 2, name: "What we take", item: `${business.url}/what-we-take` },
           { "@type": "ListItem", position: 3, name: service.type },
         ],
       },
@@ -44,10 +44,12 @@ function schemaFor({ path, service }: PageMeta) {
   return JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replaceAll("<", "\\u003c");
 }
 
+// Forwarding pages save the original referrer so Analytics still credits the right source.
 // The visit_home_page conversion in Analytics only matches /index.html, which old in-site Home links used.
 const analyticsScript = `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
 window["ga-disable-${analyticsId}"]=location.hostname==="localhost";
-gtag("js",new Date());gtag("config","${analyticsId}");
+let from;try{from=sessionStorage.getItem("referrer");sessionStorage.removeItem("referrer")}catch{}
+gtag("js",new Date());gtag("config","${analyticsId}",from?{page_referrer:from}:{});
 if(location.pathname==="/"&&document.referrer.startsWith(location.origin+"/"))gtag("event","visit_home_page");`;
 
 export function Head({ meta }: { meta: PageMeta }) {

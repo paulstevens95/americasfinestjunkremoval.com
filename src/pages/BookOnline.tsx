@@ -4,7 +4,7 @@ import { business } from "../data/business";
 import type { PageMeta } from "../types";
 
 export const meta: PageMeta = {
-  path: "/bookonline.html",
+  path: "/book-online",
   title: "Book Junk Removal in San Diego | America's Finest",
   description: `Pick a time for junk removal in San Diego or El Cajon. Choose a mattress, one or two items, or a trailer load. You can also call or text ${business.phone}.`,
 };

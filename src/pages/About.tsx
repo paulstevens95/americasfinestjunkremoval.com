@@ -5,7 +5,7 @@ import { militaryDiscount } from "../data/prices";
 import type { PageMeta } from "../types";
 
 export const meta: PageMeta = {
-  path: "/about.html",
+  path: "/about",
   title: "About Us and Service Area | El Cajon Junk Removal",
   description: "America's Finest Junk Removal is a family business in El Cajon. The owner comes to every pickup in San Diego, La Mesa, Santee, Chula Vista, and nearby.",
 };

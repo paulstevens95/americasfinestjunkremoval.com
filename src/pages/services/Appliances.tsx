@@ -4,7 +4,7 @@ import { price, tables } from "../../data/prices";
 import type { PageMeta } from "../../types";
 
 export const meta: PageMeta = {
-  path: "/appliances.html",
+  path: "/appliance-removal",
   title: "Appliance and Refrigerator Removal in San Diego",
   description: `Appliance removal in San Diego and El Cajon. Refrigerators ${price.fridge}, washers and dryers ${price.washer}. We do the lifting. Call or text ${business.phone}.`,
   service: {
@@ -19,7 +19,7 @@ export default function Appliances() {
     <ServiceLayout
       meta={meta}
       tables={[tables.appliances]}
-      related={["/ewaste.html", "/furniture.html", "/construction.html"]}
+      related={["/electronics-removal", "/furniture-removal", "/construction-debris-removal"]}
       faqs={[
         { q: "How much does refrigerator removal cost?", a: `A refrigerator or freezer costs ${price.fridge}. Text a photo to ${business.phone} for an exact price.` },
         { q: "Can I have just one small appliance picked up?", a: `Yes, but the ${price.minimum} minimum applies. Prices under ${price.minimum} are for adding an item to a larger pickup.` },

@@ -3,9 +3,9 @@ import { mainNav, services, type NavItem } from "../data/nav";
 import { Icon } from "./Icon";
 
 const desktopNav: NavItem[] = [
-  { title: "Pricing", path: "/pricing.html" },
-  { title: "What we take", path: "/whatwetake.html" },
-  { title: "About", path: "/about.html" },
+  { title: "Pricing", path: "/pricing" },
+  { title: "What we take", path: "/what-we-take" },
+  { title: "About", path: "/about" },
 ];
 
 function MenuList({ label, items, path, className }: { label: string; items: NavItem[]; path: string; className: string }) {
@@ -37,7 +37,7 @@ export function Header({ path }: { path: string }) {
               <a key={item.path} href={item.path} aria-current={item.path === path ? "page" : undefined}>{item.title}</a>
             ))}
             <a href={`tel:${business.phoneLink}`} className="tel">{business.phone}</a>
-            <a href="/bookonline.html" className="btn">Book a pickup</a>
+            <a href="/book-online" className="btn">Book a pickup</a>
           </nav>
         </div>
       </header>
@@ -50,7 +50,7 @@ export function Header({ path }: { path: string }) {
       <nav className="bar" aria-label="Quick actions">
         <a href={`tel:${business.phoneLink}`}><Icon name="phone" />Call</a>
         <a href={`sms:${business.phoneLink}`}><Icon name="text" />Text</a>
-        <a href="/bookonline.html" className="book"><Icon name="book" />Book</a>
+        <a href="/book-online" className="book"><Icon name="book" />Book</a>
         <button type="button" popoverTarget="menu"><Icon name="menu" />Menu</button>
       </nav>
     </>

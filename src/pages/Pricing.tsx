@@ -9,7 +9,7 @@ import { militaryDiscount, price, tables } from "../data/prices";
 import type { Faq, PageMeta } from "../types";
 
 export const meta: PageMeta = {
-  path: "/pricing.html",
+  path: "/pricing",
   title: `Junk Removal Prices in San Diego | From ${price.minimum}`,
   description: `San Diego junk removal prices. ${price.minimum} minimum, ${price.quarter} quarter load, ${price.half} half, ${price.full} full. Prices for mattresses, sofas, TVs, appliances, and hot tubs.`,
 };

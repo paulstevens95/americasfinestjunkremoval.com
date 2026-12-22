@@ -4,7 +4,7 @@ import { price, tables } from "../../data/prices";
 import type { PageMeta } from "../../types";
 
 export const meta: PageMeta = {
-  path: "/mattress.html",
+  path: "/mattress-removal",
   title: `Mattress Removal in San Diego | ${price.mattressTwin} to ${price.mattressKing}`,
   description: `Mattress removal in San Diego and El Cajon. Twin ${price.mattressTwin}, full or queen ${price.mattressQueen}, king ${price.mattressKing}. We carry it out of the bedroom. Book online or text ${business.phone}.`,
   service: {
@@ -19,9 +19,9 @@ export default function Mattress() {
     <ServiceLayout
       meta={meta}
       tables={[tables.mattress]}
-      bookUrl="/bookonline.html#mattress"
+      bookUrl="/book-online#mattress"
       photo={{ file: "mattress-pickup.webp", alt: "Two mattresses and a small desk loaded in our pickup truck" }}
-      related={["/furniture.html", "/junk.html", "/appliances.html"]}
+      related={["/furniture-removal", "/junk-removal", "/appliance-removal"]}
       faqs={[
         { q: "How much does it cost to have a queen mattress removed?", a: `A queen mattress is ${price.mattressQueen}.` },
         { q: "Do you take box springs?", a: `Yes, in every size. A box spring is ${price.boxSpring} when it goes with a mattress.` },

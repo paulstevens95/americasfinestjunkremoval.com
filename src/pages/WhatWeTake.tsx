@@ -7,7 +7,7 @@ import { price } from "../data/prices";
 import type { Faq, PageMeta } from "../types";
 
 export const meta: PageMeta = {
-  path: "/whatwetake.html",
+  path: "/what-we-take",
   title: "What We Take and Can't Take | San Diego Junk Removal",
   description: "We haul furniture, mattresses, appliances, TVs, hot tubs, debris, yard waste, grills, playsets, and more in San Diego. See what we can't take, too.",
 };

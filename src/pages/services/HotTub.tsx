@@ -4,7 +4,7 @@ import { price, tables } from "../../data/prices";
 import type { PageMeta } from "../../types";
 
 export const meta: PageMeta = {
-  path: "/hot-tub.html",
+  path: "/hot-tub-removal",
   title: `Hot Tub Removal in San Diego | From ${price.hotTub}`,
   description: `Hot tub removal in San Diego and El Cajon from ${price.hotTub}. Draining and disconnecting available. We break it down and haul it away. Text ${business.phone}.`,
   service: {
@@ -20,7 +20,7 @@ export default function HotTub() {
       meta={meta}
       tables={[tables.hotTub]}
       priceNote=""
-      related={["/construction.html", "/yard.html", "/junk.html"]}
+      related={["/construction-debris-removal", "/yard-waste-removal", "/junk-removal"]}
       faqs={[
         { q: "How much does it cost to remove a hot tub?", a: `It's ${price.hotTub} for an empty, disconnected tub. Add ${price.hotTubDisconnect} to disconnect it and ${price.hotTubDrain} to drain it.` },
         { q: "How can I lower the cost?", a: "Drain the tub and have it disconnected before we arrive, so you only pay for the removal." },

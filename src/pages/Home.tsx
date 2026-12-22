@@ -15,7 +15,7 @@ export const meta: PageMeta = {
 
 const faqs: Faq[] = [
   { q: "Do I need to move anything outside?", a: "No. We carry everything out of the house, garage, or yard and load it ourselves." },
-  { q: "What can't you take?", a: <>Batteries, fluorescent bulbs, liquid hazardous waste, and most other hazardous waste. <a href="/whatwetake.html">See what we take</a></> },
+  { q: "What can't you take?", a: <>Batteries, fluorescent bulbs, liquid hazardous waste, and most other hazardous waste. <a href="/what-we-take">See what we take</a></> },
   { q: "When are you open?", a: `${business.hours.text}. We're closed on Sunday.` },
   { q: "How can I pay?", a: `By ${business.payment}.` },
 ];
@@ -28,8 +28,8 @@ export default function Home() {
         <div>
           <p className="lede">From one mattress to a full house. We carry it out, load it, and haul it away. Pickups start at {price.minimum}.</p>
           <div className="btns">
-            <a className="btn primary" href="/bookonline.html">Book a pickup</a>
-            <a className="btn" href="/pricing.html">See prices</a>
+            <a className="btn primary" href="/book-online">Book a pickup</a>
+            <a className="btn" href="/pricing">See prices</a>
           </div>
         </div>
         <img
@@ -46,13 +46,13 @@ export default function Home() {
       <section className="wrap">
         <h2>What do you need hauled away?</h2>
         <ServiceList />
-        <p className="note">Something else? <a href="/whatwetake.html">See everything we take</a></p>
+        <p className="note">Something else? <a href="/what-we-take">See everything we take</a></p>
       </section>
 
       <section className="wrap">
         <h2>Larger jobs are priced by load</h2>
         <Loads />
-        <p className="note"><a href="/pricing.html#load-sizes">See what each size looks like</a></p>
+        <p className="note"><a href="/pricing#load-sizes">See what each size looks like</a></p>
       </section>
 
       <section className="wrap halves">
@@ -70,7 +70,7 @@ export default function Home() {
       <section className="wrap halves top-aligned">
         <div>
           <h2>Where we work</h2>
-          <p>We're based in {business.city} and pick up across San Diego, East County, and the South Bay. <a href="/about.html">See the full service area</a></p>
+          <p>We're based in {business.city} and pick up across San Diego, East County, and the South Bay. <a href="/about">See the full service area</a></p>
         </div>
         <Faqs faqs={faqs} />
       </section>

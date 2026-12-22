@@ -4,7 +4,7 @@ import { price } from "../../data/prices";
 import type { PageMeta } from "../../types";
 
 export const meta: PageMeta = {
-  path: "/construction.html",
+  path: "/construction-debris-removal",
   title: `Construction Debris Removal in San Diego | From ${price.quarter}`,
   description: `Construction debris and carpet removal in San Diego and El Cajon. Quarter load ${price.quarter}, half ${price.half}, full ${price.full}. For homeowners and contractors.`,
   service: {
@@ -18,10 +18,10 @@ export default function Construction() {
   return (
     <ServiceLayout
       meta={meta}
-      bookUrl="/bookonline.html#general-junk-pickup"
+      bookUrl="/book-online#general-junk-pickup"
       priceNote={`There's a ${price.minimum} minimum per pickup.`}
       photo={{ file: "construction-debris.webp", alt: "A pile of old fence boards, scrap wood, and a grill in a backyard" }}
-      related={["/yard.html", "/junk.html", "/appliances.html"]}
+      related={["/yard-waste-removal", "/junk-removal", "/appliance-removal"]}
       faqs={[
         { q: "Do you take concrete, brick, and dirt?", a: `Yes, in limited amounts because of the weight. Text a photo to ${business.phone} so we can check.` },
         { q: "Do you take old carpet?", a: "Yes. We take carpet, padding, rugs, vinyl, laminate, and damaged hardwood." },

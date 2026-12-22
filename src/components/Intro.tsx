@@ -12,7 +12,7 @@ export function Intro({ title, lede, crumb, children }: Props) {
     <div className="wrap intro">
       {crumb && (
         <nav className="crumbs" aria-label="Breadcrumb">
-          <a href="/">Home</a> / <a href="/whatwetake.html">What we take</a> / <span aria-current="page">{crumb}</span>
+          <a href="/">Home</a> / <a href="/what-we-take">What we take</a> / <span aria-current="page">{crumb}</span>
         </nav>
       )}
       <h1>{title}</h1>

@@ -24,6 +24,6 @@ export const pages: Page[] = [
 ].map(toPage);
 
 export function findPage(pathname: string): Page {
-  const path = pathname === "/index.html" ? "/" : pathname;
-  return pages.find(({ meta }) => meta.path === path || meta.path === `${path}.html`) ?? notFound;
+  const path = pathname.replace(/\.html$/, "").replace(/^\/index$/, "/");
+  return pages.find(({ meta }) => meta.path === path) ?? notFound;
 }

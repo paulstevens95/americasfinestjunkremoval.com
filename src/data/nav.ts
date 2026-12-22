@@ -11,19 +11,19 @@ export interface ServiceItem extends NavItem {
 
 export const mainNav: NavItem[] = [
   { title: "Home", path: "/" },
-  { title: "Pricing", path: "/pricing.html" },
-  { title: "What we take", path: "/whatwetake.html" },
-  { title: "Book a pickup", path: "/bookonline.html" },
-  { title: "About and service area", path: "/about.html" },
+  { title: "Pricing", path: "/pricing" },
+  { title: "What we take", path: "/what-we-take" },
+  { title: "Book a pickup", path: "/book-online" },
+  { title: "About and service area", path: "/about" },
 ];
 
 export const services: ServiceItem[] = [
-  { title: "Furniture and couches", path: "/furniture.html", price: `Sofas ${price.sofa}–${price.sectional}` },
-  { title: "Mattresses", path: "/mattress.html", price: `${price.mattressTwin}–${price.mattressKing}` },
-  { title: "Appliances and fridges", path: "/appliances.html", price: `Fridges ${price.fridge}` },
-  { title: "TVs and e-waste", path: "/ewaste.html", price: `TVs from ${price.tvSmall}` },
-  { title: "Hot tubs", path: "/hot-tub.html", price: `From ${price.hotTub}` },
-  { title: "Construction debris", path: "/construction.html", price: `Loads from ${price.quarter}` },
-  { title: "Yard waste", path: "/yard.html", price: `Loads from ${price.quarter}` },
-  { title: "Junk and cleanouts", path: "/junk.html", price: `Loads from ${price.quarter}` },
+  { title: "Furniture and couches", path: "/furniture-removal", price: `Sofas ${price.sofa}–${price.sectional}` },
+  { title: "Mattresses", path: "/mattress-removal", price: `${price.mattressTwin}–${price.mattressKing}` },
+  { title: "Appliances and fridges", path: "/appliance-removal", price: `Fridges ${price.fridge}` },
+  { title: "TVs and e-waste", path: "/electronics-removal", price: `TVs from ${price.tvSmall}` },
+  { title: "Hot tubs", path: "/hot-tub-removal", price: `From ${price.hotTub}` },
+  { title: "Construction debris", path: "/construction-debris-removal", price: `Loads from ${price.quarter}` },
+  { title: "Yard waste", path: "/yard-waste-removal", price: `Loads from ${price.quarter}` },
+  { title: "Junk and cleanouts", path: "/junk-removal", price: `Loads from ${price.quarter}` },
 ];

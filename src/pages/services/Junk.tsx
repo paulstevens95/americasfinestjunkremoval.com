@@ -4,7 +4,7 @@ import { price } from "../../data/prices";
 import type { PageMeta } from "../../types";
 
 export const meta: PageMeta = {
-  path: "/junk.html",
+  path: "/junk-removal",
   title: `Junk Hauling and Cleanouts in San Diego | From ${price.minimum}`,
   description: `Garage, estate, rental, and storage cleanouts in San Diego and El Cajon. Quarter load ${price.quarter}, half ${price.half}, full ${price.full}. Call or text ${business.phone}.`,
   service: {
@@ -18,10 +18,10 @@ export default function Junk() {
   return (
     <ServiceLayout
       meta={meta}
-      bookUrl="/bookonline.html#general-junk-pickup"
+      bookUrl="/book-online#general-junk-pickup"
       priceNote={`There's a ${price.minimum} minimum per pickup.`}
       photo={{ file: "junk-pile.webp", alt: "A large pile of boxes, buckets, wood, and bags waiting for pickup in a backyard" }}
-      related={["/furniture.html", "/appliances.html", "/construction.html"]}
+      related={["/furniture-removal", "/appliance-removal", "/construction-debris-removal"]}
       faqs={[
         { q: "Do I need to sort or bag everything first?", a: "No. Set aside anything you're keeping and point us to the rest." },
         { q: "Do you take bagged household trash?", a: "Yes, including extra trash after a move, a party, or a missed pickup." },
@@ -42,7 +42,7 @@ export default function Junk() {
         <li>Bagged trash and cardboard</li>
         <li>Furniture and appliances</li>
       </ul>
-      <p>We can't take batteries, fluorescent bulbs, liquid hazardous waste, or most other hazardous waste. <a href="/whatwetake.html#cant-take">See the full list</a></p>
+      <p>We can't take batteries, fluorescent bulbs, liquid hazardous waste, or most other hazardous waste. <a href="/what-we-take#cant-take">See the full list</a></p>
     </ServiceLayout>
   );
 }

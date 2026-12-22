@@ -4,7 +4,7 @@ import { price, tables } from "../../data/prices";
 import type { PageMeta } from "../../types";
 
 export const meta: PageMeta = {
-  path: "/furniture.html",
+  path: "/furniture-removal",
   title: `Couch and Furniture Removal in San Diego | From ${price.minimum}`,
   description: `Couch and furniture removal in San Diego and El Cajon. Sofas ${price.sofa} to ${price.sofaLarge}, sectionals ${price.sectional}, dressers ${price.furniture}, quarter load ${price.quarter}. We carry it out for you. Call or text ${business.phone}.`,
   service: {
@@ -21,7 +21,7 @@ export default function Furniture() {
       tables={[tables.furniture]}
       priceNote={`There's a ${price.minimum} minimum per pickup. For pieces that aren't listed, text a photo for a price.`}
       photo={{ file: "furniture-trailer.webp", alt: "Our dump trailer filled above the rails with furniture and mattresses" }}
-      related={["/mattress.html", "/appliances.html", "/junk.html"]}
+      related={["/mattress-removal", "/appliance-removal", "/junk-removal"]}
       faqs={[
         { q: "How much does it cost to remove a couch?", a: `A sofa up to 84 inches is ${price.sofa}. A larger sofa or one with recliners is ${price.sofaLarge}, and a sectional is ${price.sectional}.` },
         { q: "Will you take furniture that's broken or stained?", a: "Yes. Condition doesn't matter." },
